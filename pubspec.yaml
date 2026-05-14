@@ -1,0 +1,25 @@
+name: appapi
+description: A sample command-line application.
+version: 1.0.0
+# repository: https://github.com/my_org/my_repo
+
+environment:
+  sdk: ^3.11.1
+
+# Add regular dependencies here.
+dependencies:
+  basic_utils: ^5.8.2
+  dart_jsonwebtoken: ^3.4.0
+  dotenv: ^4.2.0
+  firebase_admin: ^0.3.1+2
+  http: ^1.6.0
+  jose: ^0.3.5+1
+  path: ^1.9.0
+  postgres: ^3.5.9
+  shelf: ^1.4.2
+  shelf_cors_headers: ^0.1.5
+  shelf_router: ^1.1.4
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
